@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "694240084605",
+    "firebase_url": "https://midterm-3924d-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "midterm-3924d",
+    "storage_bucket": "midterm-3924d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:694240084605:android:bc9e6f8f38884be3e42714",
+        "android_client_info": {
+          "package_name": "com.example.midterm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdrswuOlKMFwPlIt6-NysON_RVeTVHhlY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:694240084605:android:ed848fa2d3694b7ee42714",
+        "android_client_info": {
+          "package_name": "com.example.midterm_exam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdrswuOlKMFwPlIt6-NysON_RVeTVHhlY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
